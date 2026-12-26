@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المقالات والأدلة الدراسية | حاسبة المعدل الجامعي</title>
+  <meta name="description" content="مقالات وأدلة لطلاب الجامعة الجزائرية: كيفية حساب المعدل، نظام LMD، TD وTP، ونصائح لتحسين الأداء الأكاديمي.">
+  <link rel="canonical" href="https://webetud.netlify.app/blog.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VDDR0VK9GE"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-VDDR0VK9GE');</script>
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar">
+    <a href="index.html" class="brand"><span class="logo">📊</span><span>حاسبة المعدل</span></a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="blog.html" class="active">المقالات</a></li>
+      <li><a href="about.html">من نحن</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang-switcher">
+        <button class="lang-btn" onclick="toggleLang()"><span id="langFlag">🇩🇿</span><span id="langName">العربية</span><span>▾</span></button>
+        <div class="lang-dropdown" id="langDropdown">
+          <div class="lang-option active" data-lang="ar">🇩🇿 العربية</div>
+          <div class="lang-option" data-lang="en">🇬🇧 English</div>
+          <div class="lang-option" data-lang="fr">🇲🇫 Français</div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container" style="padding-top: 40px; padding-bottom: 40px;">
+  <h1 style="font-family: 'Cairo'; font-size: 2rem; color: var(--primary-dark); margin-bottom: 24px;">المقالات والأدلة</h1>
+
+  <div class="article-grid">
+    <a href="blog/gpa-calculation.html" class="article-card">
+      <div class="thumb">🧮</div>
+      <div class="body">
+        <h3>كيف تحسب معدل السداسي بدقة؟</h3>
+        <p>شرح مفصل للطريقة الصحيحة مع أمثلة عملية وفق نظام LMD الجزائري.</p>
+      </div>
+    </a>
+
+    <a href="blog/lmd-system.html" class="article-card">
+      <div class="thumb">🎓</div>
+      <div class="body">
+        <h3>نظام LMD في الجزائر: دليل شامل</h3>
+        <p>الوحدات، المعاملات، الامتحانات، والاستدراك (Rattrapage).</p>
+      </div>
+    </a>
+
+    <a href="blog/td-tp-exam.html" class="article-card">
+      <div class="thumb">📚</div>
+      <div class="body">
+        <h3>الفرق بين TD و TP والامتحان (EMD)</h3>
+        <p>فهم أنواع التقييم وكيفية حساب وزن كل منها في معدل المادة.</p>
+      </div>
+    </a>
+
+    <a href="blog/improve-gpa.html" class="article-card">
+      <div class="thumb">🚀</div>
+      <div class="body">
+        <h3>7 نصائح لرفع معدلك الجامعي</h3>
+        <p>استراتيجيات عملية لتتحسن درجاتك في السداسي القادم.</p>
+      </div>
+    </a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-bottom"><p>© 2025 حاسبة المعدل الجامعي</p></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
